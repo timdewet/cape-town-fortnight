@@ -283,7 +283,8 @@ body.curate .dayhead { top:calc(var(--rail-h) + var(--map-h) + 38px); }
 .foot { margin-top:64px; max-width:60ch; font-size:14px; color:var(--muted); }
 
 /* the Thursday email: a bar under the day's picks until it is used or dismissed, and the same form in the footer.
-   Both post to Buttondown in a new tab; the page itself loads nothing from Buttondown */
+   Both post to Buttondown in a new tab; the page itself loads nothing from Buttondown. Under each, a line to the
+   WhatsApp channel */
 .signup { max-width:720px; margin:12px 0 4px; padding:12px 14px; background:var(--wash); border-radius:8px; color:var(--ink); }
 .signup[hidden] { display:none; }
 .su-head { display:flex; align-items:baseline; gap:12px; }
@@ -298,7 +299,9 @@ body.curate .dayhead { top:calc(var(--rail-h) + var(--map-h) + 38px); }
 .su-note { margin:7px 0 0; font-size:13px; line-height:1.4; color:var(--muted); }
 .su-done { margin:9px 0 0; font-size:15px; font-weight:600; }
 .su-done:empty { display:none; }
-.signup.sent .su-row, .signup.sent .su-note, .signup.sent .su-x { display:none; }
+.su-wa { margin:5px 0 0; font-size:13px; line-height:1.4; color:var(--muted); }
+.su-wa a { color:var(--ink); font-weight:600; text-decoration-color:var(--protea); white-space:nowrap; }
+.signup.sent .su-row, .signup.sent .su-note, .signup.sent .su-wa, .signup.sent .su-x { display:none; }
 .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }   /* a field only bots fill */
 .foot .signup { margin:0 0 24px; }
 .masthead .mh-mail { white-space:nowrap; }
@@ -417,9 +420,9 @@ body.curate .dayhead { top:calc(var(--rail-h) + var(--map-h) + 38px); }
     <div class="status" id="status" aria-live="polite"></div>
     <div id="ended"></div>
     <div id="out"></div>
-    <form class="signup" id="signup-bar" data-where="bar" action="https://buttondown.com/api/emails/embed-subscribe/capetown_fortnightly" method="post" target="_blank" rel="noopener" hidden><div class="su-head"><p>Get our <b>Thursday weekend picks</b> by email — free, no ads, unsubscribe anytime.</p><button type="button" class="su-x" data-su-close>Not now</button></div><div class="su-row"><label class="vh" for="su-bar">Email address</label><input type="email" name="email" id="su-bar" required autocomplete="email" placeholder="Your email address"><span class="hp" aria-hidden="true"><label>Leave this empty <input type="text" tabindex="-1" autocomplete="off"></label></span><button type="submit">Sign up</button></div><p class="su-note">We&#x27;ll email you a link to confirm. Buttondown, our mail service, keeps your address for this email and nothing else.</p><p class="su-done" role="status"></p></form>
+    <form class="signup" id="signup-bar" data-where="bar" action="https://buttondown.com/api/emails/embed-subscribe/capetown_fortnightly" method="post" target="_blank" rel="noopener" hidden><div class="su-head"><p>Get our <b>Thursday weekend picks</b> by email — free, no ads, unsubscribe anytime.</p><button type="button" class="su-x" data-su-close>Not now</button></div><div class="su-row"><label class="vh" for="su-bar">Email address</label><input type="email" name="email" id="su-bar" required autocomplete="email" placeholder="Your email address"><span class="hp" aria-hidden="true"><label>Leave this empty <input type="text" tabindex="-1" autocomplete="off"></label></span><button type="submit">Sign up</button></div><p class="su-note">We&#x27;ll email you a link to confirm. Buttondown, our mail service, keeps your address for this email and nothing else.</p><p class="su-wa">Prefer WhatsApp? <a href="https://whatsapp.com/channel/0029Vb9JleU9sBI0dmqW0u25" target="_blank" rel="noopener" data-wa="bar">Follow our Thursday picks channel<span aria-hidden="true">&nbsp;↗</span></a></p><p class="su-done" role="status"></p></form>
     <footer class="foot">
-      <form class="signup" id="signup-foot" data-where="foot" action="https://buttondown.com/api/emails/embed-subscribe/capetown_fortnightly" method="post" target="_blank" rel="noopener"><div class="su-head"><p>Get our <b>Thursday weekend picks</b> by email — free, no ads, unsubscribe anytime.</p></div><div class="su-row"><label class="vh" for="su-foot">Email address</label><input type="email" name="email" id="su-foot" required autocomplete="email" placeholder="Your email address"><span class="hp" aria-hidden="true"><label>Leave this empty <input type="text" tabindex="-1" autocomplete="off"></label></span><button type="submit">Sign up</button></div><p class="su-note">We&#x27;ll email you a link to confirm. Buttondown, our mail service, keeps your address for this email and nothing else.</p><p class="su-done" role="status"></p></form>
+      <form class="signup" id="signup-foot" data-where="foot" action="https://buttondown.com/api/emails/embed-subscribe/capetown_fortnightly" method="post" target="_blank" rel="noopener"><div class="su-head"><p>Get our <b>Thursday weekend picks</b> by email — free, no ads, unsubscribe anytime.</p></div><div class="su-row"><label class="vh" for="su-foot">Email address</label><input type="email" name="email" id="su-foot" required autocomplete="email" placeholder="Your email address"><span class="hp" aria-hidden="true"><label>Leave this empty <input type="text" tabindex="-1" autocomplete="off"></label></span><button type="submit">Sign up</button></div><p class="su-note">We&#x27;ll email you a link to confirm. Buttondown, our mail service, keeps your address for this email and nothing else.</p><p class="su-wa">Prefer WhatsApp? <a href="https://whatsapp.com/channel/0029Vb9JleU9sBI0dmqW0u25" target="_blank" rel="noopener" data-wa="foot">Follow our Thursday picks channel<span aria-hidden="true">&nbsp;↗</span></a></p><p class="su-done" role="status"></p></form>
       <p>Not listed: online-only events, conferences and trade shows, religious services.</p>
       <p>Each event links to the organiser or ticket seller. Times and prices change, so check there before you go.</p>
       <p>Made in Cape Town by Timothy de Wet. The listings are gathered every week by software from venues' and organisers' own
@@ -1022,6 +1025,13 @@ document.addEventListener("submit", ev => {
   if (hp && hp.value) { ev.preventDefault(); signedUp(f); return; }   // only a bot fills the field people cannot see
   if (window.goatcounter) window.goatcounter.count({path: "signup: " + f.dataset.where, event: true});
   setTimeout(() => signedUp(f), 0);   // once the browser has sent it
+});
+// the WhatsApp channel, beside the email: counted as "whatsapp: bar|foot" against the email's "signup: bar|foot". A
+// reader who follows it is not offered the bar again on later visits (it stays for this one; the footer keeps both)
+document.addEventListener("click", ev => {
+  const w = ev.target.closest("a[data-wa]"); if (!w) return;
+  if (window.goatcounter) window.goatcounter.count({path: "whatsapp: " + w.dataset.wa, event: true});
+  try { if (!localStorage.getItem("ef-signup")) localStorage.setItem("ef-signup", "whatsapp"); } catch (e) {}
 });
 document.addEventListener("click", ev => {
   if (ev.target.closest("[data-su-close]")) {
