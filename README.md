@@ -7,4 +7,4 @@ The page is one self-contained file. It lists public events gathered from venues
 their newsletters and Instagram, and the ticket sites, read and sorted by a language model. Each event links to the
 organiser or ticket seller; the page republishes no descriptions or images.
 
-Spotted a mistake? Email capetowneventstdw@gmail.com.
+Spotted a mistake? Email capetowneventstdw+feedback@gmail.com.
