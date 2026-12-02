@@ -1,0 +1,5 @@
+# Cape Town Fortnightly: every page may be crawled.
+User-agent: *
+Allow: /
+
+Sitemap: https://fortnightly.capetown/sitemap.xml
