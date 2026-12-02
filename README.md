@@ -1,6 +1,6 @@
 # Cape Town Fortnightly
 
-What's on in Cape Town and the Winelands. Live at https://fortnightly.capetown/
+What's on in Cape Town and the Winelands, collated from Instagram, ticketing providers and hundreds of venues. Live at https://fortnightly.capetown/
 
 This repository holds only the published page and is rewritten by the weekly pipeline; nothing is edited here by hand.
 The page is one self-contained file. It lists public events gathered from venues' and organisers' own announcements,

@@ -1,7 +1,7 @@
 {
   "name": "Cape Town Fortnightly",
   "short_name": "Fortnightly",
-  "description": "What's on in Cape Town and the Winelands.",
+  "description": "What's on in Cape Town and the Winelands, collated from Instagram, ticketing providers and hundreds of venues.",
   "id": "/",
   "start_url": "./",
   "scope": "./",
