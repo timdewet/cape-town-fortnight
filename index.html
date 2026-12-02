@@ -510,13 +510,16 @@ if (savedKeys.size) {   // something saved under an older key of the same item (
 const today = iso(new Date());
 const ended = today > D.end;
 // opened from a phone's home screen the page runs as an app, with no reload: back to it on another day, or hours later,
-// it reloads, so it opens on today and on the latest build
+// it reloads, so it opens on today and on the latest build. Each opening there is counted, "app: opened", and so is an
+// install through Chrome, "app: installed" (an iPhone tells the page nothing): the page view alone cannot tell them apart
 if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) {
   const opened = Date.now();
   document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible" && (iso(new Date()) !== today || Date.now() - opened > 6 * 36e5)) location.reload();
   });
+  counted("app: opened", "from the home screen", 20);
 }
+window.addEventListener("appinstalled", () => counted("app: installed", "through the browser"));
 const first = !ended && today > D.start ? today : D.start;
 const DAYS = []; for (let d = first; d <= D.end; d = addDays(d, 1)) DAYS.push(d);
 const WEEKEND = (() => {
