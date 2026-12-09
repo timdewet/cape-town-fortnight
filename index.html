@@ -575,7 +575,7 @@ D.items.forEach((it, k) => {
   if (CUR) {
     // a first visit also ticks what the slate suggests (viewer.py, 8 Dec 2026), on the day the slate gave it
     const fresh = it.slate && !seeded.includes(it.id);   // suggested, and not ticked here before
-    if ((seedPicks && (it.carried || it.slate)) || fresh) marks[String(it.id)] = it.ongoing ? "" : (it.slate && it.cover.some(c => c.day === it.slate_day) ? it.slate_day : ((it.cover.find(c => c.day >= first) || it.cover[0] || {}).day || ""));
+    if ((seedPicks && (it.carried || it.slate)) || fresh) marks[String(it.id)] = it.ongoing ? "" : (it.slate && it.cover.some(c => c.day === it.slate_day) ? it.slate_day : (it.pick_day && it.cover.some(c => c.day === it.pick_day) ? it.pick_day : ((it.cover.find(c => c.day >= first) || it.cover[0] || {}).day || "")));
     if (fresh) { seeded.push(it.id); it.seededNow = true; }
     it.pick = String(it.id) in marks;
   }
